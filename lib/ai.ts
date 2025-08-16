@@ -199,7 +199,7 @@ export async function generateAIAnswer(
     3. Offers actionable advice
     4. Keeps the response concise but informative (2-3 sentences)
     
-    Return only the answer text, no additional formatting.`;
+    Return only the answer text, no additional formatting. All currency will be in South African Rands`;
 
     const completion = await openai.chat.completions.create({
       model: 'deepseek/deepseek-chat-v3-0324:free',

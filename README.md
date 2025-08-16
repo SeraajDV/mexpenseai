@@ -135,8 +135,6 @@ The application uses a simple yet effective database schema:
 - **User**: Stores user information from Clerk
 - **Record**: Stores expense transactions with categories and amounts
 
-View the complete database diagram: [Eraser Diagram](https://app.eraser.io/workspace/XhlJP6Rdmx6nrGR0SpKz?origin=share)
-
 ## 🎯 Key Features Walkthrough
 
 ### 1. Smart Expense Adding
